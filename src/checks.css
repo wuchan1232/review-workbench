@@ -1,0 +1,44 @@
+.row [role="timer"] {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.panel > .checks {
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.checks > details {
+  min-width: 0;
+  flex-basis: 9rem;
+}
+.checks > details[open] {
+  flex-basis: 100%;
+}
+.checks > .soft {
+  margin-left: auto;
+}
+.checks .check {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.check .check-name {
+  overflow-wrap: anywhere;
+  min-width: 0;
+  flex-basis: 6rem;
+  color: var(--fg);
+}
+.check-name small {
+  display: block;
+  font-weight: 400;
+  color: var(--dim);
+}
+.check-name small code {
+  padding: 0;
+  background: transparent;
+  color: inherit;
+}
+.popup > small.merge-evidence {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+  font-weight: 400;
+}

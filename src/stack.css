@@ -1,0 +1,39 @@
+.pull-stack {
+  margin-block: 0 18px;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: var(--sub);
+}
+.pull-stack h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  margin: 4px 0 5px;
+}
+.pull-stack h2 svg {
+  width: 16px;
+}
+.pull-stack ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.pull-stack li + li {
+  border-top: 1px solid var(--line);
+}
+.pull-stack button {
+  width: 100%;
+  justify-content: flex-start;
+  gap: 8px;
+}
+.pull-stack button > .cut {
+  flex: 1;
+  text-align: left;
+  min-width: 0;
+}
+.pull-stack small {
+  color: var(--dim);
+  white-space: nowrap;
+}

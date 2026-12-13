@@ -1,0 +1,63 @@
+.rw-file-search {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 8px 6px 2px;
+  padding: 3px 7px;
+  min-height: 34px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  color: var(--dim);
+}
+.rw-file-search:focus-within {
+  border-color: var(--blue);
+}
+.rw-file-search > svg {
+  flex: none;
+}
+.rw-file-search input {
+  min-width: 0;
+  width: 100%;
+  background: transparent;
+  border: 0;
+  padding: 3px 0;
+  color: var(--fg);
+  outline: none;
+  font: inherit;
+}
+.rw-file-search input:focus-visible {
+  outline: none;
+}
+.rw-file-search button,
+.rw-file-step button {
+  padding: 3px;
+}
+.rw-file-step {
+  gap: 4px;
+  padding: 1px 8px 2px;
+  color: var(--dim);
+  font-size: 11px;
+}
+.rw-file-note-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  white-space: nowrap;
+  font-size: 11px;
+  color: var(--dim);
+}
+.rw-file-note-count > svg.lucide {
+  width: 12px;
+  height: 12px;
+}
+.files .folder[aria-disabled="true"] {
+  cursor: default;
+}
+
+.rw-files-dismiss {
+  display: none;
+}
+.rw-changes:not([data-overlay="true"]) .rw-changes-sidebar > .files > .scroll {
+  padding-bottom: var(--rw-chat-inset, 0px);
+  scroll-padding-bottom: var(--rw-chat-inset, 0px);
+}

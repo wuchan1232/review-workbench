@@ -1,0 +1,75 @@
+.remote-thread {
+  margin: 7px 16px 9px clamp(10px, 5%, 42px);
+  padding: 9px 14px;
+  font: 13px/1.55 var(--font-sans, system-ui);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--sub);
+  overflow-wrap: anywhere;
+  scroll-margin-block: 52px 130px;
+}
+.remote-thread:focus,
+.remote-thread:focus-within {
+  outline: 2px solid var(--blue);
+  outline-offset: 1px;
+}
+.remote-thread summary,
+.remote-archive summary {
+  color: var(--dim);
+  cursor: pointer;
+}
+.remote-thread summary strong {
+  color: var(--fg);
+}
+.remote-thread summary span {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--fg);
+}
+.remote-thread[open] summary span {
+  display: none;
+}
+.remote-body {
+  white-space: pre-wrap;
+  margin-top: 6px;
+  max-height: 35vh;
+  overflow: auto;
+}
+.remote-reply {
+  border-top: 1px solid var(--line);
+  margin-top: 8px;
+  padding: 7px 0 0 14px;
+}
+.remote-archive {
+  margin-block: 14px;
+}
+.remote-label,
+.thread .remote-jump {
+  overflow-wrap: anywhere;
+  font: 12px/1.5 var(--mono);
+  margin-top: 7px;
+  text-align: left;
+}
+.thread .remote-jump {
+  color: var(--blue);
+  white-space: normal;
+}
+.thread .remote-jump:hover {
+  text-decoration: underline;
+}
+.rw-thread-reply {
+  margin-top: 10px;
+}
+.rw-thread-reply textarea {
+  field-sizing: content;
+  resize: vertical;
+  max-height: 32vh;
+}
+.rw-reply-preview {
+  overflow-wrap: anywhere;
+}
+.dialog .rw-reply-preview p {
+  white-space: pre-wrap;
+}

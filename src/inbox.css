@@ -1,0 +1,54 @@
+.list-group .choices.compact button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.list-group .choices.compact button > .avatar {
+  display: inline-grid;
+  height: 16px;
+  width: 16px;
+  font-size: 9px;
+}
+
+.list-group .choices.compact button > span:last-child {
+  min-width: 0;
+  display: block;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.inbox-pending > div {
+  padding: 6px 8px;
+}
+
+.inbox-pending .dense {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.inbox-pending .inbox-line {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  height: 19px;
+}
+
+.inbox-pending .row {
+  margin-top: 5px;
+  gap: 5px;
+  height: 18px;
+}
+
+.inbox-pending .skeleton.dot {
+  width: 16px;
+  height: 16px;
+}
+
+.inbox-pending .inbox-tail {
+  width: 24px;
+  height: 12px;
+}
+.list-group .section-title[data-drop="before"] { box-shadow: inset 0 2px var(--blue, #668fff); }
+.list-group .section-title[data-drop="after"] { box-shadow: inset 0 -2px var(--blue, #668fff); }
